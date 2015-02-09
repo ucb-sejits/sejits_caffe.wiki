@@ -1,1 +1,2 @@
-Welcome to the sejits_caffe wiki!
+## Pages
+[Installation](https://github.com/ucb-sejits/sejits_caffe/wiki/Installation)
