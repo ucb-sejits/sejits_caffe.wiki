@@ -22,8 +22,8 @@ $ cd sejits_caffe
 $ mkvirtualenv sejits_caffe
 $ pip install nose
 $ workon sejits_caffe  # have to do this to get nosetests in your path
-$ export LLVM_CONFIG=llvm-config-3.5  # If your llvm-config for LLVM 3.5 has a special name
 $ pip install -r requirements.txt
+$ ./build_clBLAS.sh
 $ nosetests
 .....
 ----------------------------------------------------------------------
