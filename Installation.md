@@ -1,21 +1,3 @@
-## LLVM (3.5)
-### OSX
-```
-brew tap homebrew/versions
-brew install llvm35
-```
-
-### Ubuntu
-```
-deb http://llvm.org/apt/precise/ llvm-toolchain-precise-3.5 main
-deb-src http://llvm.org/apt/precise/ llvm-toolchain-precise-3.5 main
-deb http://ppa.launchpad.net/ubuntu-toolchain-r/test/ubuntu precise main
-
-wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key|sudo apt-key add -
-
-sudo apt-get install clang-3.5 llvm-3.5 llvm-3.5-dev
-```
-
 # virtualenv
 
 Setup virtualenvwrapper.
