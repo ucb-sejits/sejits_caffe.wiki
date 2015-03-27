@@ -18,8 +18,8 @@ source /usr/local/bin/virtualenvwrapper.sh
 # Install
 
 ## Non Python Dependencies
-1) lmdb
-2) protobuf
+1. lmdb
+2. protobuf
 
 ### OSX
 ```shell
