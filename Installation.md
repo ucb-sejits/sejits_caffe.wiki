@@ -16,6 +16,17 @@ source /usr/local/bin/virtualenvwrapper.sh
 ```
 
 # Install
+
+## Non Python Dependencies
+1) lmdb
+2) protobuf
+
+### OSX
+```shell
+brew install lmdb protobuf
+```
+
+## Setup
 ```shell
 $ git clone git@github.com:ucb-sejits/sejits_caffe.git
 $ cd sejits_caffe
